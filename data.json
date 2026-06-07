@@ -1,0 +1,52 @@
+{
+  "name": "Sweta Singh",
+  "role": "Web Developer",
+  "tagline": "B.Tech AIML student crafting clean, functional web experiences.",
+  "heroImage": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=500&h=500&fit=crop",
+  "about": "I'm a third-year B.Tech student specializing in Artificial Intelligence and Machine Learning at Shri Ramswaroop Memorial College of Engineering and Management. I love building for the web, turning ideas into responsive, accessible interfaces and exploring how AI can make products smarter.",
+  "aboutImage": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+  "education": {
+    "degree": "B.Tech in Artificial Intelligence & Machine Learning (AIML)",
+    "year": "3rd Year",
+    "college": "Shri Ramswaroop Memorial College of Engineering and Management"
+  },
+  "contact": {
+    "email": "sweta.singh@example.com",
+    "github": "https://github.com/",
+    "vercel": "https://vercel.com/"
+  },
+  "skills": [
+    { "name": "Python", "level": "Proficient" },
+    { "name": "JavaScript", "level": "Proficient" },
+    { "name": "HTML", "level": "Advanced" },
+    { "name": "CSS", "level": "Advanced" },
+    { "name": "GitHub", "level": "Comfortable" },
+    { "name": "Vercel", "level": "Comfortable" }
+  ],
+  "projects": [
+    {
+      "title": "Responsive Portfolio",
+      "description": "A data-driven personal portfolio built with vanilla HTML, CSS, and JavaScript. All content loads dynamically from a JSON file with smooth scroll-reveal animations.",
+      "tags": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+      "imagePosition": "left"
+    },
+    {
+      "title": "AIML Mini Projects",
+      "description": "A collection of machine learning experiments in Python covering data preprocessing, model training, and visualization with real-world datasets.",
+      "tags": ["Python", "Machine Learning"],
+      "link": "https://github.com/",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+      "imagePosition": "right"
+    },
+    {
+      "title": "Web App Deployments",
+      "description": "Front-end projects shipped to production using GitHub workflows and Vercel for instant, scalable hosting with automated deployments.",
+      "tags": ["GitHub", "Vercel", "JavaScript"],
+      "link": "https://github.com/",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop",
+      "imagePosition": "left"
+    }
+  ]
+}

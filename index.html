@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-bg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Sweta Singh, a web developer and B.Tech AIML student skilled in Python, HTML, CSS, JavaScript, GitHub, and Vercel."
+    />
+    <title>Sweta Singh — Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a href="#hero" class="brand" id="nav-brand">SS</a>
+        <div class="nav-right">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="hero" aria-labelledby="hero-name">
+        <div class="hero-content">
+          <p class="eyebrow" id="hero-role"></p>
+          <h1 class="hero-name" id="hero-name"></h1>
+          <p class="hero-tagline" id="hero-tagline"></p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <img id="hero-image" class="hero-image" alt="Profile" />
+        </div>
+      </section>
+
+      <section id="about" class="section" aria-labelledby="about-title">
+        <h2 class="section-title" id="about-title">About</h2>
+        <div class="about-content">
+          <div class="about-text-wrap">
+            <p class="about-text" id="about-text"></p>
+            <div class="education-card" id="education-card"></div>
+          </div>
+          <div class="about-image-wrap">
+            <img id="about-image" class="about-image" alt="About" />
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <h2 class="section-title" id="skills-title">Skills</h2>
+        <ul class="skills-grid" id="skills-grid"></ul>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <h2 class="section-title" id="projects-title">Projects</h2>
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <h2 class="section-title" id="contact-title">Contact</h2>
+        <p class="contact-intro">Let&apos;s build something together.</p>
+        
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="form-name">Name</label>
+            <input type="text" id="form-name" name="name" placeholder="Your name" required />
+            <span class="error-msg" id="error-name"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" name="email" placeholder="your@email.com" required />
+            <span class="error-msg" id="error-email"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-phone">Phone</label>
+            <input type="tel" id="form-phone" name="phone" placeholder="+91 (optional)" />
+            <span class="error-msg" id="error-phone"></span>
+          </div>
+          
+          <div class="form-group">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" name="message" placeholder="Tell me what you&apos;re working on..." rows="5" required></textarea>
+            <span class="error-msg" id="error-message"></span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        
+        <div class="success-message" id="success-message" style="display: none;">
+          <h3>Thanks for reaching out!</h3>
+          <p>I&apos;ll get back to you as soon as possible.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p id="footer-text"></p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
